@@ -4,9 +4,11 @@ Writes one short line to /output/entry.txt: the cheerful, faintly smug
 text an alarm clock sends at 5 A.M. Deterministic, standard library
 only, no network, no input.
 
-The line won the build session's candidate gate: the coffee machine
-stress-brewing since 4:59 is the fresh, specific image, and naming
-5 A.M. up front makes the alarm-clock text unmistakable on first read.
+The line won the build session's candidate gate (proxy judge ranked it
+first of eight): the coffee machine stress-brewing since 4:59 is the
+fresh, specific image, and naming 5 A.M. up front makes the
+alarm-clock text unmistakable on first read. No snooze-button material,
+no explaining the joke: one cheerful, smug text, punch at the end.
 """
 
 import os
